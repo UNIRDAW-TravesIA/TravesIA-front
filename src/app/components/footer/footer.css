@@ -5,7 +5,7 @@ footer {
 }
 
 footer .contenido {
-    @apply flex flex-row justify-between items-center p-3;
+    @apply flex flex-col md:flex-row justify-between items-center p-3;
 }
 
 footer .logo-footer {
@@ -13,7 +13,7 @@ footer .logo-footer {
 }
 
 footer .menu-footer {
-    @apply flex flex-col gap-2 md:flex-row md:gap-1 h-full items-center;
+    @apply flex flex-row gap-2 md:gap-1 h-full items-center;
 }
 
 footer .copyright {
