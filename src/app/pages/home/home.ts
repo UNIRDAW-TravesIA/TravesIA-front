@@ -27,12 +27,13 @@ export class Home {
     messages = inject(Data).messages;
 
     bannerMessage = signal(this.messages[0]);
-    
-    computed = () => {
+
+    finalMessage = computed(() => {
         setInterval(() => {
             this.bannerMessage.set(this.messages[Math.floor(Math.random() * this.messages.length)]);
-        }, 1000);
-    };
+        }, 5000);
+        return this.bannerMessage();
+    });
     
     
 }
