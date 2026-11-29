@@ -94,10 +94,13 @@
 }
 
 @layer components {
-  /* Estilos base de componentes. Van en el host (<app-...>), así que cualquier
-     utilidad que se pase con class="" en la invocación gana a estas reglas. */
 
-  /* Botón (app-button) */
+  .app-home {
+    @apply block bg-no-repeat bg-cover bg-[url('/images/bg-home.jpeg')] bg-top-right md:bg-position-[right_top_-8rem] ;
+  }
+
+
+
   .boton {
     @apply relative box-border inline-flex items-center justify-end-safe text-center md:max-w-fit  text-white border-2 border-transparent py-1;
   }
