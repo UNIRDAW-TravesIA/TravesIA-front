@@ -1,4 +1,4 @@
-import { Component, inject, signal, computed } from '@angular/core';
+import { Component, inject, signal, computed, effect } from '@angular/core';
 import { Auth } from '../../core/services/auth/auth';
 import { Chat } from '../../components/chat/chat';
 import { ReactiveFormsModule } from '@angular/forms';
@@ -26,14 +26,25 @@ export class Home {
 
     messages = inject(Data).messages;
 
-    bannerMessage = signal(this.messages[0]);
+    counterMessage = signal(0);
+
+    timeInterval = 3000;
 
     finalMessage = computed(() => {
-        setInterval(() => {
-            this.bannerMessage.set(this.messages[Math.floor(Math.random() * this.messages.length)]);
-        }, 5000);
-        return this.bannerMessage();
+        if (!this.messages.length) return null;
+        return this.messages[this.counterMessage()];
     });
     
-    
+    constructor() {
+        effect((onCleanup) => {
+
+            if (this.messages.length <= 1) return;
+
+            const interval = setInterval(() => {
+                this.counterMessage.update((index) => (index + 1) % this.messages.length);
+            }, this.timeInterval);
+
+            onCleanup(() => clearInterval(interval));
+        });
+    }
 }
