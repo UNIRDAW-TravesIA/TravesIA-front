@@ -1,0 +1,21 @@
+@reference '../../../styles.css';
+
+footer {
+    @apply w-full bg-secondary;
+}
+
+footer .contenido {
+    @apply flex flex-row justify-between items-center p-3;
+}
+
+footer .logo-footer {
+    @apply invert my-4;
+}
+
+footer .menu-footer {
+    @apply flex flex-col gap-2 md:flex-row md:gap-1 h-full items-center;
+}
+
+footer .copyright {
+    @apply text-center p-3 text-white;
+}

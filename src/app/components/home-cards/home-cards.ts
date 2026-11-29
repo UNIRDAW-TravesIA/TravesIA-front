@@ -7,7 +7,7 @@ import { Button } from '../button/button';
   selector: 'app-home-cards',
   imports: [FaIconComponent, Button],
   templateUrl: './home-cards.html',
-  styleUrl: './home-cards.css',
+  styleUrls: ['./home-cards.css'],
   host: {
     'class': 'home-cards'
   }

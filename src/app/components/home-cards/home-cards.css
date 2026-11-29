@@ -1,0 +1,44 @@
+@reference "../../../styles.css";
+
+.card {
+    @apply w-full md:min-w-[400px] mb-5 lg:mb-0 shrink-0;
+    scroll-snap-align: start;
+}
+
+.card .cards-container {
+    @apply flex flex-col md:flex-row gap-4 px-0 md:px-4;
+}
+
+.card .izquierda {
+    @apply relative w-full md:w-1/2;
+}
+
+.card .izquierda img {
+    @apply rounded-lg w-full aspect-square object-cover h-full max-h-50;
+}
+
+.card .boton-detalles {
+    @apply absolute bottom-2 -right-3 z-1;
+}
+
+
+
+.card .derecha {
+    @apply w-full md:w-1/2;
+}
+
+.card .derecha .descripcion { 
+    @apply line-clamp-2 text-gray-600 leading-0 overflow-hidden text-ellipsis;
+}
+
+.card .derecha .boton-detalles {
+    @apply absolute bottom-2 -right-3 z-1;
+}
+
+.card .derecha .contenedor-tags {
+    @apply flex flex-wrap gap-2 mt-2;
+}
+
+.card .derecha .contenedor-tags .tag {
+    @apply bg-secondary text-white px-2 py-1 text-[10px] rounded-full mr-0.5;
+}
