@@ -1,15 +1,20 @@
-<article class="home-cards card">
-    <div class="cards-container flex flex-row gap-4">
-        <div class="imagen">
+<article class="card">
+    <div class="cards-container">
+        <div class="izquierda">
             <img src="{{popular().image}}" alt="{{popular().title}}">
-            <app-button variant="icono" link="{{popular().url}}" type="button">
+            <app-button class="boton-detalles" variant="icono" link="{{popular().url}}" type="button">
                 <fa-icon [icon]="faChevronRight"></fa-icon>
             </app-button>
         </div>
-        <div class="content">
+        <div class="derecha">
             <h3>{{popular().title}}</h3>
-            <p class="duracion">{{popular().duracion}}</p>
-            <p class="descripcion">{{popular().descripcion}}</p>
+            <p class="duracion"><small>{{popular().duracion}}</small></p>
+            <p class="descripcion" title="{{popular().descripcion}}"><small>{{popular().descripcion}}</small></p>
+            <div class="contenedor-tags">
+                @for (tag of popular().tags; track $index) {
+                    <small class="tag">{{tag}}</small>
+                }
+            </div>
         </div>
     </div>
 </article>  

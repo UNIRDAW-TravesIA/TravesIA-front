@@ -1,0 +1,21 @@
+@reference "../../../styles.css";
+
+.hero {
+    @apply md:w-[75%] lg:w-[60%] 2xl:w-[40%];
+}
+
+.lista-destinos {
+    @apply flex flex-col md:flex-row gap-6 md:gap-3 md:overflow-x-auto md:snap-x md:snap-mandatory md:scroll-smooth pb-4;
+}
+
+.banner {
+    @apply py-30 bg-primary text-white text-center;
+}
+
+.banner h2 em {
+    @apply text-4xl font-bold mb-4;
+}
+
+.banner h2 span {
+    @apply text-lg block;
+}

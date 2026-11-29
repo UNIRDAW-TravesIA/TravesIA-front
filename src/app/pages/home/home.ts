@@ -1,8 +1,9 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal, computed } from '@angular/core';
 import { Auth } from '../../core/services/auth/auth';
 import { Chat } from '../../components/chat/chat';
 import { ReactiveFormsModule } from '@angular/forms';
 import { HomeCards } from '../../components/home-cards/home-cards';
+import { Data } from '../../core/services/data/data';
 
 /**
  * Página de inicio, mostrada en la ruta raíz (`/`).
@@ -20,35 +21,18 @@ export class Home {
     
     auth = inject(Auth);
     logged = this.auth.isLoggedIn;
+
+    populares = inject(Data).populares;
+
+    messages = inject(Data).messages;
+
+    bannerMessage = signal(this.messages[0]);
     
-    populares: Array<any> = [
-        {
-            title: 'París',
-            duracion: '5 días',
-            descripcion: 'Descubre la ciudad del amor y la luz.',
-            image: 'https://picsum.photos/200/300',
-            url: '/details/paris'
-        },
-        {
-            title: 'Roma',
-            duracion: '7 días',
-            descripcion: 'Explora la historia y la cultura de la capital italiana.',
-            image: 'https://picsum.photos/200/300',
-            url: '/details/roma'
-        },
-        {
-            title: 'Londres',
-            duracion: '6 días',
-            descripcion: 'Vive la historia y la modernidad de la capital británica.',
-            image: 'https://picsum.photos/200/300',
-            url: '/details/londres'
-        },
-        {
-            title: 'Barcelona',
-            duracion: '4 días',
-            descripcion: 'Disfruta del arte, la arquitectura y las playas de la ciudad condal.',
-            image: 'https://picsum.photos/200/300',
-            url: '/details/barcelona'
-        }
-    ];
+    computed = () => {
+        setInterval(() => {
+            this.bannerMessage.set(this.messages[Math.floor(Math.random() * this.messages.length)]);
+        }, 1000);
+    };
+    
+    
 }
