@@ -1,7 +1,7 @@
 @reference "../../../styles.css";
 
 .card {
-    @apply w-full md:min-w-[400px] mb-5 p-3 lg:mb-0 shrink-0 snap-start;
+    @apply w-full md:min-w-[400px] mb-5 p-3 lg:mb-0 shrink-0 snap-start shadow-xl;
 }
 
 .card .cards-container {

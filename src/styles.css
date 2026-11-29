@@ -39,7 +39,7 @@
   }
 
   main section {
-    @apply p-3 my-10;
+    @apply p-3 mb-10;
   }
 
   h1 {

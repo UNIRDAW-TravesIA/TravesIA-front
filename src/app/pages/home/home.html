@@ -6,7 +6,7 @@
 <section class="destinos-populares">
     <h2>Destinos populares</h2>
     <div class="lista-destinos">
-        @for (destino of populares; track destino.title){
+        @for (destino of popularesVisibles(); track destino.title){
             <app-home-cards [popular]="destino"></app-home-cards>
         }
     </div>
