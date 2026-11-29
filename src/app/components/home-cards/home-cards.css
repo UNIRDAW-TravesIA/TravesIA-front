@@ -1,8 +1,7 @@
 @reference "../../../styles.css";
 
 .card {
-    @apply w-full md:min-w-[400px] mb-5 lg:mb-0 shrink-0;
-    scroll-snap-align: start;
+    @apply w-full md:min-w-[400px] mb-5 p-3 lg:mb-0 shrink-0 snap-start;
 }
 
 .card .cards-container {
