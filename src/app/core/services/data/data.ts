@@ -38,36 +38,36 @@ export class Data {
       tags: ['arte', 'arquitectura', 'playas', 'cultura', 'gastronomía'],
       url: '/details/barcelona'
     }, {
-      title: 'París',
+      title: 'Perú',
       duracion: '5 días',
-      descripcion: 'Descubre la ciudad del amor y la luz. Un viaje inolvidable te espera.',
+      descripcion: 'Explora la riqueza cultural y natural de Perú. Un viaje inolvidable te espera.',
       image: 'https://picsum.photos/id/29/200/300',
-      tags: ['romance', 'ciudad'],
-      url: '/details/paris'
+      tags: ['cultura', 'naturaleza'],
+      url: '/details/peru'
     },
     {
-      title: 'Roma',
+      title: 'Calatrava',
       duracion: '7 días',
-      descripcion: 'Explora la historia y la cultura de la capital italiana.',
+      descripcion: 'Descubre la obra arquitectónica de Santiago Calatrava.',
       image: 'https://picsum.photos/id/30/200/300',
       tags: ['historia', 'cultura'],
-      url: '/details/roma'
+      url: '/details/calatrava'
     },
     {
-      title: 'Londres',
+      title: 'Nueva York',
       duracion: '6 días',
-      descripcion: 'Vive la historia y la modernidad de la capital británica.',
+      descripcion: 'Vive la historia y la modernidad de la ciudad que nunca duerme.',
       image: 'https://picsum.photos/id/31/200/300',
       tags: ['historia', 'modernidad'],
-      url: '/details/londres'
+      url: '/details/nueva-york'
     },
     {
-      title: 'Barcelona',
+      title: 'Asturias',
       duracion: '4 días',
-      descripcion: 'Disfruta del arte, la arquitectura y las playas de la ciudad condal.',
+      descripcion: 'Disfruta de la naturaleza, la cultura y la gastronomía de Asturias.',
       image: 'https://picsum.photos/id/32/200/300',
       tags: ['arte', 'arquitectura', 'playas'],
-      url: '/details/barcelona'
+      url: '/details/asturias'
     }
   ];
 
