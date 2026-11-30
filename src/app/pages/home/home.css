@@ -1,7 +1,27 @@
 @reference "../../../styles.css";
 
 .hero {
-    @apply md:w-[75%] lg:w-[60%] 2xl:w-[40%];
+    @apply w-full bg-primary/20 p-15;
+}
+
+.hero .content {
+    @apply flex flex-row justify-around gap-7;
+}
+
+.hero .izquierda {
+    @apply flex flex-col justify-center md:w-[75%] lg:w-[50%];
+}
+
+.hero .derecha {
+    @apply flex flex-col justify-center md:w-[25%] lg:w-[50%];
+}
+
+.descripcion {
+    @apply text-lg mb-8;
+}
+
+.descripcion ul {
+    @apply list-disc px-10;
 }
 
 .lista-destinos {
