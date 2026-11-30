@@ -10,7 +10,7 @@ import { Logo } from '../logo/logo';
   selector: 'app-footer',
   imports: [Menu, Logo],
   templateUrl: './footer.html',
-  styleUrls: ['./footer.css'],
+  styleUrl: './footer.css',
 })
 export class Footer {
   /**
